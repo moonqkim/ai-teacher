@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>2026-12-10 · 오늘 소식 · 최소한의 AI 뉴스</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../static/style.css?v=cda8c0e424">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="../index.html"><span class="logo">AI</span> 최소한의 AI 뉴스</a>
+    <nav>
+      <a href="../index.html">오늘</a>
+      <a href="../weekly/2026-W49.html">주간 요약</a>
+      <a href="../archive.html">지난 소식</a>
+      <a href="../sources.html">소스 현황</a>
+      <button class="theme" type="button" aria-label="테마 전환" onclick="toggleTheme()">◐</button>
+    </nav>
+  </div>
+  
+  <div class="wrap viewbar" role="tablist" aria-label="보기 선택">
+    <a role="tab" href="../daily/2026-12-10.html" class="on" aria-selected="true">오늘 소식</a><a role="tab" href="../peers/index.html" class="" aria-selected="false">숙박업계 AI 현황판</a>
+  </div>
+  
+</header>
+<main class="wrap">
+
+
+
+
+<section class="hero">
+  <div class="date-nav">
+    <a href="../daily/2026-12-09.html">← 2026-12-09</a>
+    <span class="date">2026-12-10 · 오늘 소식</span>
+    <span></span>
+  </div>
+  <h1>구글은 AI 도구를 쪼개고, 기업은 핵심 코드를 다시 쓴다</h1>
+  
+  <div class="tldr">
+    <div class="label">바쁘면 이것만 — 오늘 3줄 요약</div>
+    <ol><li>쇼피파이, 스토어프런트 렌더러를 AI로 러스트 재작성 → 묵은 핵심 코드도 손댈 대상이 됐다</li><li>구글 나노 바나나 3, 생성보다 &#39;편집&#39;이 핵심 → 새로 뽑기보다 고쳐 쓰는 작업으로 무게 이동</li><li>뉴욕 주지사, AI로 규제 500건 넘게 손봤다고 밝힘 → 행정 규정 정리도 AI 작업 목록에</li></ol>
+  </div>
+  
+  <p class="sub">후보 269건 중 16건을 골랐어요 · 소스 134/137 정상
+    · 요약 Claude Code
+    </p>
+
+  
+</section>
+
+
+<section>
+  <h2 class="sec">오늘의 핵심 <small>한 줄씩만 읽어도 됩니다</small></h2>
+  <div class="grid top">
+    
+<article class="card full" data-cat="B1" data-id="64e2572cbed53525"
+  data-title="쇼피파이, AI로 스토어프런트 렌더러를 러스트로 재작성 (90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust)" data-text="쇼피파이, ai로 스토어프런트 렌더러를 러스트로 재작성 ai 에이전트 묶음이 통과 테스트 20개에서 하루 800억 요청 처리까지 90 days to black friday: rewriting shopify’s storefront renderer in rust shopify engineering">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-B">B1 기업 도입 사례</span>
+    <span>Shopify Engineering</span>
+    <span>· 12-08 22:57</span>
+    
+  </div>
+  <h3><a href="https://shopify.engineering/rust" target="_blank" rel="noopener">쇼피파이, AI로 스토어프런트 렌더러를 러스트로 재작성</a></h3>
+  <p class="one">AI 에이전트 묶음이 통과 테스트 20개에서 하루 800억 요청 처리까지</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">쇼피파이는 블랙프라이데이까지 90일을 남기고 상점 화면을 그려 주는 핵심 모듈(스토어프런트 렌더러)을 러스트 언어로 다시 썼다. 작업은 AI 에이전트 여러 대가 맡았고, 처음엔 통과하는 명세 테스트가 20개뿐이었지만 하루 800억 건 요청을 받는 수준까지 올라갔다고 밝혔다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>핵심 서비스 재작성도 AI에 맡길 수 있다는 실제 사례</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>명세(spec) 통과 수를 진척 지표로 두고 에이전트에 레거시 모듈 이식을 맡기는 방식을 검토해 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://shopify.engineering/rust" target="_blank" rel="noopener">원제: 90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust ↗</a></p>
+  
+</article>
+
+<article class="card full" data-cat="A1" data-id="e1b34cb7b142d3b5"
+  data-title="구글 나노 바나나 3, &#39;편집 능력&#39;이 핵심 ([AINews] Nano Banana 3: Editability is All You Need)" data-text="구글 나노 바나나 3, &#39;편집 능력&#39;이 핵심 구글 이미지 생성 모델이 연례 업데이트로 편집 기능을 강화했다. [ainews] nano banana 3: editability is all you need latent space">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A1 모델 출시·업데이트</span>
+    <span>Latent Space</span>
+    <span>· 12-09 21:07</span>
+    
+  </div>
+  <h3><a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/" target="_blank" rel="noopener">구글 나노 바나나 3, &#39;편집 능력&#39;이 핵심</a></h3>
+  <p class="one">구글 이미지 생성 모델이 연례 업데이트로 편집 기능을 강화했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">뉴스레터는 구글의 최상위 이미지 생성 모델이 1년 주기 업데이트를 받았다고 전한다. 핵심 변화는 새로 만드는 능력보다 이미 만든 이미지를 원하는 대로 고치는 &#39;편집&#39; 쪽이며, 포토샵을 대체하는 방향에 더 가까워졌다고 평가했다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>이미지 제작 외주·툴 비용을 다시 계산해 볼 시점이다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>기존 이미지 생성 파이프라인에 &#39;재생성&#39; 대신 &#39;부분 편집&#39; 호출을 넣어 결과 일관성을 비교해 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/" target="_blank" rel="noopener">원제: [AINews] Nano Banana 3: Editability is All You Need ↗</a></p>
+  
+</article>
+
+<article class="card full" data-cat="B2" data-id="c344ceebabc4ae30"
+  data-title="뉴욕 주지사 &#34;AI로 규제 500건 넘게 손봤다&#34; (New York governor says she made ‘over 500’ reforms with the help of AI)" data-text="뉴욕 주지사 &#34;ai로 규제 500건 넘게 손봤다&#34; 호컬 주지사, ai를 활용해 규제 개선 516건을 제안했다고 발표 new york governor says she made ‘over 500’ reforms with the help of ai the verge ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-B">B2 산업별 적용</span>
+    <span>The Verge AI</span>
+    <span>· 12-09 21:00</span>
+    
+  </div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms" target="_blank" rel="noopener">뉴욕 주지사 &#34;AI로 규제 500건 넘게 손봤다&#34;</a></h3>
+  <p class="one">호컬 주지사, AI를 활용해 규제 개선 516건을 제안했다고 발표</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">캐시 호컬 뉴욕 주지사가 수요일, 수십 개 주 기관에 걸친 규제 개선안을 발표했다. 더버지에 공유된 초안 문서에는 516건의 규제 변경 제안이 담겼고, 행정 절차의 번거로움을 줄이려는 작업에 AI를 활용했다고 밝혔다. 앞으로 변경이 더 나올 예정이다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>공공 행정 절차 정리에 AI를 쓰는 사례가 늘고 있다</dd></div>
+      
+      
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms" target="_blank" rel="noopener">원제: New York governor says she made ‘over 500’ reforms with the help of AI ↗</a></p>
+  
+</article>
+
+<article class="card full" data-cat="A2" data-id="bbc5a5529dd5a2a3"
+  data-title="구글, 수정이 맞는지 스스로 증명하는 버그 수정 에이전트 (Building a bug-fixing agent that proves its patches and gets better as it learns)" data-text="구글, 수정이 맞는지 스스로 증명하는 버그 수정 에이전트 구글이 패치의 타당성을 검증하고 학습으로 개선되는 버그 수정 에이전트를 소개했다. building a bug-fixing agent that proves its patches and gets better as it learns google cloud ai blog">
+  <div class="meta">
+    
+    <span class="chip cat-A">A2 개발자 도구·API</span>
+    <span>Google Cloud AI Blog</span>
+    <span>· 12-09 02:00</span>
+    
+  </div>
+  <h3><a href="https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/" target="_blank" rel="noopener">구글, 수정이 맞는지 스스로 증명하는 버그 수정 에이전트</a></h3>
+  <p class="one">구글이 패치의 타당성을 검증하고 학습으로 개선되는 버그 수정 에이전트를 소개했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">구글 엔지니어링 임원들이 쓴 글이다. 버그를 자동으로 찾아도 팀이 그만큼 빨리 고치지 못하면 의미가 없다는 문제의식에서 출발한다. 앞서 공개한 제출 전 상시 스캔(맨티스)과 분류 시스템에 이어, 수정안을 스스로 검증하고 경험이 쌓이면서 나아지는 수정 에이전트로 마무리 단계를 닫는다는 내용이다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>보안 결함을 &#39;찾는&#39; 단계에서 &#39;고치는&#39; 단계까지 자동화가 넘어간다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>코드 수정 에이전트를 붙일 때 &#39;패치 생성&#39;과 함께 &#39;패치 검증 통과&#39; 조건을 CI에 필수로 걸어두는 구조를 참고하자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/" target="_blank" rel="noopener">원제: Building a bug-fixing agent that proves its patches and gets better as it learns ↗</a></p>
+  
+</article>
+
+<article class="card full" data-cat="A3" data-id="8f15e3915103dea7"
+  data-title="구글, 업무용 AI 조수 &#39;제미나이 미니스&#39; 출시 (Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work)" data-text="구글, 업무용 ai 조수 &#39;제미나이 미니스&#39; 출시 구글이 dots·muse 같은 작은 업무 보조 ai 캐릭터들을 공개했다. google launches gemini minis, cute assistants like dots and muse meant to help you with work techcrunch ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A3 AI 제품·서비스</span>
+    <span>TechCrunch AI</span>
+    <span>· 12-09 23:30</span>
+    
+  </div>
+  <h3><a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" target="_blank" rel="noopener">구글, 업무용 AI 조수 &#39;제미나이 미니스&#39; 출시</a></h3>
+  <p class="one">구글이 Dots·Muse 같은 작은 업무 보조 AI 캐릭터들을 공개했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">구글이 제미나이 미니스라는 이름으로 작고 친근한 AI 도우미들을 선보였다. Dots, Muse 등 각각의 캐릭터가 있고, 업무를 돕는 용도라고 소개됐다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI 도구가 &#39;하나의 챗봇&#39;에서 역할별 조수로 쪼개진다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>범용 챗봇 하나 대신 역할을 좁힌 보조 에이전트 여러 개로 나누는 설계를 검토해 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" target="_blank" rel="noopener">원제: Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work ↗</a></p>
+  
+</article>
+
+    
+<article class="card full" data-cat="C7" data-id="e2b5b70c5888e917"
+  data-title="국내 여행사(복수), AI 에이전트 대리 예약 차단 (South Korean Travel Agencies Tell Customers to Book Trips Themselves)" data-text="국내 여행사(복수), ai 에이전트 대리 예약 차단 국내 여행사들이 ai 에이전트의 대리 예약을 잇따라 막고 있으며, 민감한 개인정보 유출 위험을 이유로 들었다. south korean travel agencies tell customers to book trips themselves 검색 · travel booking ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip tag">숙박업계 AI</span>
+    
+    <span>검색 · travel booking AI</span>
+    <span>· 12-09 01:03</span>
+    
+  </div>
+  <h3><a href="https://www.mk.co.kr/en/society/12229856" target="_blank" rel="noopener">국내 여행사(복수), AI 에이전트 대리 예약 차단</a></h3>
+  <p class="one">국내 여행사들이 AI 에이전트의 대리 예약을 잇따라 막고 있으며, 민감한 개인정보 유출 위험을 이유로 들었다.</p>
+  
+  
+  
+  <div class="fold">
+    
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI 비서가 예약을 대신하는 시대를 예약 사업자들이 선택적으로 거부하면서, 에이전트와 공급자 사이의 인증·결제 규칙이 새 숙제로 떠올랐다.</dd></div>
+      
+      
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.mk.co.kr/en/society/12229856" target="_blank" rel="noopener">원제: South Korean Travel Agencies Tell Customers to Book Trips Themselves ↗</a></p>
+  <p class="also">같은 소식: <a href="https://www.mk.co.kr/news/society/12229856" target="_blank" rel="noopener">기사 1</a></p>
+</article>
+
+  </div>
+</section>
+
+
+
+
+<section class="tools">
+  <input class="js-q" type="search" placeholder="오늘 소식 검색" aria-label="검색">
+  <div class="chips js-chips">
+    <button class="on" data-f="all">전체</button>
+    
+    <button data-f="B1">B1 기업 도입 사례 <small>2</small></button>
+    
+    <button data-f="B2">B2 산업별 적용 <small>2</small></button>
+    
+    <button data-f="B3">B3 국내 사례 <small>1</small></button>
+    
+    <button data-f="B4">B4 실패·사고 사례 <small>1</small></button>
+    
+    <button data-f="C2">C2 규제·정책 <small>1</small></button>
+    
+    <button data-f="A1">A1 모델 출시·업데이트 <small>3</small></button>
+    
+    <button data-f="A2">A2 개발자 도구·API <small>2</small></button>
+    
+    <button data-f="A3">A3 AI 제품·서비스 <small>2</small></button>
+    
+    <button data-f="A4">A4 오픈소스 <small>1</small></button>
+    
+    <button data-f="A5">A5 벤치마크·순위 <small>1</small></button>
+    
+  </div>
+</section>
+
+
+
+
+
+<section class="group">
+  <h2 class="sec">AI로 효과 본 사례 — 모든 산업 <small>제목만 훑어보세요</small></h2>
+  
+  <div class="catblock">
+    <div class="grid">
+<article class="card" data-cat="B1" data-id="c789d9010e9ffd85"
+  data-title="그랩, 분석 AI에 &#39;시험&#39; 매겨 정확도 15%→개선 (Part 1: Grading an analytics agent like an exam)" data-text="그랩, 분석 ai에 &#39;시험&#39; 매겨 정확도 15%→개선 그랩이 분석 ai 답변을 시험처럼 채점, 첫 정확도 15.1%였다 part 1: grading an analytics agent like an exam grab tech">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-B">B1 기업 도입 사례</span>
+    <span>Grab Tech</span>
+    <span>· 12-09 09:00</span>
+    
+  </div>
+  <h3><a href="https://engineering.grab.com/part-1-grading-an-analytics-agent" target="_blank" rel="noopener">그랩, 분석 AI에 &#39;시험&#39; 매겨 정확도 15%→개선</a></h3>
+  <p class="one">그랩이 분석 AI 답변을 시험처럼 채점, 첫 정확도 15.1%였다</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">그랩 내부 팀들이 주문 이행 지표를 AI 에이전트에 물어보는데, 답이 맞든 틀리든 자신 있게 들린다. 그래서 각 주제를 담당하는 분석가가 직접 시험 문제를 만들어 채점하고, 틀린 답은 고칠 수 있는 담당자에게 넘기는 규칙을 뒀다. 사람 검토를 붙여 AI가 자기 시험에 맞춰 외우는 것도 막았다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI 답변의 믿을 수 있는 정도를 숫자로 관리하는 방법</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>담당자가 직접 만든 정답셋으로 평가 세트를 꾸리고, 실패 유형별 담당자 라우팅 규칙을 함께 설계해 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://engineering.grab.com/part-1-grading-an-analytics-agent" target="_blank" rel="noopener">원제: Part 1: Grading an analytics agent like an exam ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="B1" data-id="64e2572cbed53525"
+  data-title="쇼피파이, AI로 스토어프런트 렌더러를 러스트로 재작성 (90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust)" data-text="쇼피파이, ai로 스토어프런트 렌더러를 러스트로 재작성 ai 에이전트 묶음이 통과 테스트 20개에서 하루 800억 요청 처리까지 90 days to black friday: rewriting shopify’s storefront renderer in rust shopify engineering">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-B">B1 기업 도입 사례</span>
+    <span>Shopify Engineering</span>
+    <span>· 12-08 22:57</span>
+    
+  </div>
+  <h3><a href="https://shopify.engineering/rust" target="_blank" rel="noopener">쇼피파이, AI로 스토어프런트 렌더러를 러스트로 재작성</a></h3>
+  <p class="one">AI 에이전트 묶음이 통과 테스트 20개에서 하루 800억 요청 처리까지</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">쇼피파이는 블랙프라이데이까지 90일을 남기고 상점 화면을 그려 주는 핵심 모듈(스토어프런트 렌더러)을 러스트 언어로 다시 썼다. 작업은 AI 에이전트 여러 대가 맡았고, 처음엔 통과하는 명세 테스트가 20개뿐이었지만 하루 800억 건 요청을 받는 수준까지 올라갔다고 밝혔다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>핵심 서비스 재작성도 AI에 맡길 수 있다는 실제 사례</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>명세(spec) 통과 수를 진척 지표로 두고 에이전트에 레거시 모듈 이식을 맡기는 방식을 검토해 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://shopify.engineering/rust" target="_blank" rel="noopener">원제: 90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="B2" data-id="c344ceebabc4ae30"
+  data-title="뉴욕 주지사 &#34;AI로 규제 500건 넘게 손봤다&#34; (New York governor says she made ‘over 500’ reforms with the help of AI)" data-text="뉴욕 주지사 &#34;ai로 규제 500건 넘게 손봤다&#34; 호컬 주지사, ai를 활용해 규제 개선 516건을 제안했다고 발표 new york governor says she made ‘over 500’ reforms with the help of ai the verge ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-B">B2 산업별 적용</span>
+    <span>The Verge AI</span>
+    <span>· 12-09 21:00</span>
+    
+  </div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms" target="_blank" rel="noopener">뉴욕 주지사 &#34;AI로 규제 500건 넘게 손봤다&#34;</a></h3>
+  <p class="one">호컬 주지사, AI를 활용해 규제 개선 516건을 제안했다고 발표</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">캐시 호컬 뉴욕 주지사가 수요일, 수십 개 주 기관에 걸친 규제 개선안을 발표했다. 더버지에 공유된 초안 문서에는 516건의 규제 변경 제안이 담겼고, 행정 절차의 번거로움을 줄이려는 작업에 AI를 활용했다고 밝혔다. 앞으로 변경이 더 나올 예정이다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>공공 행정 절차 정리에 AI를 쓰는 사례가 늘고 있다</dd></div>
+      
+      
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms" target="_blank" rel="noopener">원제: New York governor says she made ‘over 500’ reforms with the help of AI ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="B2" data-id="44912716b4639219"
+  data-title="로우스, 영상·AI로 도움 필요한 손님 먼저 찾는다 (Lowe’s uses AI, video tech to send customers help before they ask)" data-text="로우스, 영상·ai로 도움 필요한 손님 먼저 찾는다 매장 영상과 ai로 도움이 필요해 보이는 고객을 찾아 직원을 보낸다 lowe’s uses ai, video tech to send customers help before they ask cx dive">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-B">B2 산업별 적용</span>
+    <span>CX Dive</span>
+    <span>· 12-10 05:22</span>
+    
+  </div>
+  <h3><a href="https://www.customerexperiencedive.com/news/lowes-ai-video-tech-send-customers-help-before-they-ask/876879/" target="_blank" rel="noopener">로우스, 영상·AI로 도움 필요한 손님 먼저 찾는다</a></h3>
+  <p class="one">매장 영상과 AI로 도움이 필요해 보이는 고객을 찾아 직원을 보낸다</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">미국 홈임프루브먼트 유통업체 로우스가 수요일 발표한 기술이다. 매장 영상과 AI를 함께 써서 도움이 필요해 보이는 고객을 감지하고, 그 자리로 직원을 보내 응대한다. 고객이 직접 요청하기 전에 먼저 다가가는 방식이다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>고객이 말하기 전에 응대하는 방식이 매장으로 들어왔다</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>기존 매장 CCTV 영상을 응대 트리거로 쓰는 구조라, 영상 분석 결과를 직원 단말 알림으로 연결하는 흐름을 참고할 만하다.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.customerexperiencedive.com/news/lowes-ai-video-tech-send-customers-help-before-they-ask/876879/" target="_blank" rel="noopener">원제: Lowe’s uses AI, video tech to send customers help before they ask ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="B3" data-id="8d8a43bb36c5ff0f"
+  data-title="마스오토·롯데글로벌로지스, 자율주행 트레일러 상용 운송 시작 (마스오토·롯데글로벌로지스, 인천~울산 하루 800km 달린다…자율주행 트레일러 상용 운송 개시)" data-text="마스오토·롯데글로벌로지스, 자율주행 트레일러 상용 운송 시작 인천~울산 왕복 800km에서 국내 첫 자율주행 트레일러 화물운송 개시 마스오토·롯데글로벌로지스, 인천~울산 하루 800km 달린다…자율주행 트레일러 상용 운송 개시 벤처스퀘어">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-B">B3 국내 사례</span>
+    <span>벤처스퀘어</span>
+    <span>· 12-09 15:22</span>
+    
+  </div>
+  <h3><a href="https://www.venturesquare.net/1135281/" target="_blank" rel="noopener">마스오토·롯데글로벌로지스, 자율주행 트레일러 상용 운송 시작</a></h3>
+  <p class="one">인천~울산 왕복 800km에서 국내 첫 자율주행 트레일러 화물운송 개시</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">마스오토와 롯데글로벌로지스가 인천~울산 왕복 800km 구간에서 국내 최초로 자율주행 트레일러 상용 화물운송을 시작했다. 현대자동차 엑시언트 기반 35톤급 트레일러에 마스오토의 AI 자율주행 시스템 &#39;마스 파일럿&#39;을 적용했다. 해외 수출용 조선 기자재를 주 5회 운송한다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>자율주행이 시범이 아니라 실제 돈 받는 운송에 들어갔다</dd></div>
+      
+      
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.venturesquare.net/1135281/" target="_blank" rel="noopener">원제: 마스오토·롯데글로벌로지스, 인천~울산 하루 800km 달린다…자율주행 트레일러 상용 운송 개시 ↗</a></p>
+  
+</article>
+</div>
+  </div>
+</section>
+
+
+
+
+<section class="group">
+  <h2 class="sec">시장 움직임 — 사고·규제·투자 <small>제목만 훑어보세요</small></h2>
+  
+  <div class="catblock">
+    <div class="grid">
+<article class="card" data-cat="B4" data-id="160d39781d0150fb"
+  data-title="Z세대 현장직 절반 이상 &#34;AI 때문에 퇴사 고려&#34; (More than half of Gen Z front-line workers say they plan to quit over AI frustrations)" data-text="z세대 현장직 절반 이상 &#34;ai 때문에 퇴사 고려&#34; 현장직 z세대 과반이 ai 관련 불만으로 퇴사 계획이라고 답했다. more than half of gen z front-line workers say they plan to quit over ai frustrations hr dive">
+  <div class="meta">
+    
+    <span class="chip cat-B">B4 실패·사고 사례</span>
+    <span>HR Dive</span>
+    <span>· 12-10 04:02</span>
+    
+  </div>
+  <h3><a href="https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/" target="_blank" rel="noopener">Z세대 현장직 절반 이상 &#34;AI 때문에 퇴사 고려&#34;</a></h3>
+  <p class="one">현장직 Z세대 과반이 AI 관련 불만으로 퇴사 계획이라고 답했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">HR Dive가 전한 조사에 따르면, 경영진이 생각하는 AI의 작동 방식과 현장 직원이 실제로 AI를 쓰는 방식 사이에 괴리가 있다. 이 간극이 번아웃(소진)으로 이어지고 있다는 분석이다. 현장직 Z세대 중 절반 이상은 이 불만 때문에 퇴사할 계획이라고 응답했다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI 도입이 현장 인력 이탈로 이어질 수 있다는 경고다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>내부 AI 도구를 만들 때 실제 현장 사용자의 사용 흐름과 불만 지점을 먼저 수집해 설계에 반영해 볼 만하다.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/" target="_blank" rel="noopener">원제: More than half of Gen Z front-line workers say they plan to quit over AI frustrations ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="C2" data-id="dc1e90227f654d39"
+  data-title="AI가 찾아낸 .NET 결함, 익스체인지 서버 위험 (AI Finds .NET Flaw Enabling Unauthenticated Code Execution on Exchange Servers)" data-text="ai가 찾아낸 .net 결함, 익스체인지 서버 위험 ai 도움을 받은 연구로 익스체인지 서버의 .net 결함이 발견됐다. ai finds .net flaw enabling unauthenticated code execution on exchange servers small business trends">
+  <div class="meta">
+    
+    <span class="chip cat-C">C2 규제·정책</span>
+    <span>Small Business Trends</span>
+    <span>· 12-09 22:52</span>
+    
+  </div>
+  <h3><a href="https://smallbiztrends.com/ai-finds-net-flaw-enabling-unauthenticated-code-execution-on-exchange-servers/" target="_blank" rel="noopener">AI가 찾아낸 .NET 결함, 익스체인지 서버 위험</a></h3>
+  <p class="one">AI 도움을 받은 연구로 익스체인지 서버의 .NET 결함이 발견됐다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">AI를 활용한 연구에서 마이크로소프트 .NET의 결함이 드러났다. 이 결함은 인증 없이도 익스체인지 서버에서 코드를 실행할 수 있게 만들 수 있는 것으로 설명된다. 소규모 사업자는 보안 업데이트 적용 여부를 점검해야 한다는 내용이다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>보안 취약점 발견에 AI가 실제로 쓰이기 시작했다는 신호다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>.NET·익스체인지 사용 중이면 패치 적용 상태를 먼저 확인하고, 취약점 탐색에 AI 보조 도구를 시험해 보라.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://smallbiztrends.com/ai-finds-net-flaw-enabling-unauthenticated-code-execution-on-exchange-servers/" target="_blank" rel="noopener">원제: AI Finds .NET Flaw Enabling Unauthenticated Code Execution on Exchange Servers ↗</a></p>
+  
+</article>
+</div>
+  </div>
+</section>
+
+
+
+
+<section class="group">
+  <h2 class="sec">기술·제품 <small>제목만 훑어보세요</small></h2>
+  
+  <div class="catblock">
+    <div class="grid">
+<article class="card" data-cat="A1" data-id="e1b34cb7b142d3b5"
+  data-title="구글 나노 바나나 3, &#39;편집 능력&#39;이 핵심 ([AINews] Nano Banana 3: Editability is All You Need)" data-text="구글 나노 바나나 3, &#39;편집 능력&#39;이 핵심 구글 이미지 생성 모델이 연례 업데이트로 편집 기능을 강화했다. [ainews] nano banana 3: editability is all you need latent space">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A1 모델 출시·업데이트</span>
+    <span>Latent Space</span>
+    <span>· 12-09 21:07</span>
+    
+  </div>
+  <h3><a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/" target="_blank" rel="noopener">구글 나노 바나나 3, &#39;편집 능력&#39;이 핵심</a></h3>
+  <p class="one">구글 이미지 생성 모델이 연례 업데이트로 편집 기능을 강화했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">뉴스레터는 구글의 최상위 이미지 생성 모델이 1년 주기 업데이트를 받았다고 전한다. 핵심 변화는 새로 만드는 능력보다 이미 만든 이미지를 원하는 대로 고치는 &#39;편집&#39; 쪽이며, 포토샵을 대체하는 방향에 더 가까워졌다고 평가했다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>이미지 제작 외주·툴 비용을 다시 계산해 볼 시점이다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>기존 이미지 생성 파이프라인에 &#39;재생성&#39; 대신 &#39;부분 편집&#39; 호출을 넣어 결과 일관성을 비교해 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/" target="_blank" rel="noopener">원제: [AINews] Nano Banana 3: Editability is All You Need ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A1" data-id="1fc4baac72c3af3a"
+  data-title="포켓몬 고 제작사, 현실 3D 지도 AI &#39;베가&#39; 공개 (The creator of Pokémon Go has built an AI model that mirrors the real world)" data-text="포켓몬 고 제작사, 현실 3d 지도 ai &#39;베가&#39; 공개 나이앤틱 스페이셜이 사진·센서로 3d 지도를 만드는 베가를 공개했다. the creator of pokémon go has built an ai model that mirrors the real world mit technology review ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A1 모델 출시·업데이트</span>
+    <span>MIT Technology Review AI</span>
+    <span>· 12-09 02:00</span>
+    
+  </div>
+  <h3><a href="https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/" target="_blank" rel="noopener">포켓몬 고 제작사, 현실 3D 지도 AI &#39;베가&#39; 공개</a></h3>
+  <p class="one">나이앤틱 스페이셜이 사진·센서로 3D 지도를 만드는 베가를 공개했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">포켓몬 고를 만든 나이앤틱에서 분사한 나이앤틱 스페이셜이 AI 모델 베가를 발표했다. 사진과 센서 데이터를 받아 현실을 정확한 3D 지도로 바꾸며, 기존 방식보다 훨씬 빠르다고 회사는 설명한다. 기계가 실제 공간을 돌아다니는 데 쓰일 것이라는 게 회사 설명이다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>로봇·AR 서비스의 &#39;현실 지도&#39; 확보 비용이 달라진다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>위치 기반·AR 기능을 준비 중이면 자체 3D 스캔 대신 공간 지도 모델 연동을 선택지에 올려두자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/" target="_blank" rel="noopener">원제: The creator of Pokémon Go has built an AI model that mirrors the real world ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A1" data-id="5356b7cf09b61cde"
+  data-title="구글 검색 안에서 이미지 생성·편집 가능 (Create and edit images in Search with Nano Banana 3, our best image model yet.)" data-text="구글 검색 안에서 이미지 생성·편집 가능 나노 바나나 3가 구글 검색에 들어가 단계별 편집과 투명 배경을 지원한다. create and edit images in search with nano banana 3, our best image model yet. google ai blog">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A1 모델 출시·업데이트</span>
+    <span>Google AI Blog</span>
+    <span>· 12-09 02:00</span>
+    
+  </div>
+  <h3><a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/" target="_blank" rel="noopener">구글 검색 안에서 이미지 생성·편집 가능</a></h3>
+  <p class="one">나노 바나나 3가 구글 검색에 들어가 단계별 편집과 투명 배경을 지원한다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">구글은 자사 최고 이미지 모델이라고 소개한 나노 바나나 3를 구글 검색에 넣었다. 검색 화면에서 이미지를 만들고, 한 단계씩 정확하게 고칠 수 있으며 배경을 투명하게 만드는 기능도 제공한다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>이미지 작업의 출발점이 검색창으로 옮겨간다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>투명 배경 출력은 썸네일·배너 자동화에 바로 쓸 수 있으니 디자인 에셋 생성 흐름에서 테스트해 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/" target="_blank" rel="noopener">원제: Create and edit images in Search with Nano Banana 3, our best image model yet. ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A2" data-id="bbc5a5529dd5a2a3"
+  data-title="구글, 수정이 맞는지 스스로 증명하는 버그 수정 에이전트 (Building a bug-fixing agent that proves its patches and gets better as it learns)" data-text="구글, 수정이 맞는지 스스로 증명하는 버그 수정 에이전트 구글이 패치의 타당성을 검증하고 학습으로 개선되는 버그 수정 에이전트를 소개했다. building a bug-fixing agent that proves its patches and gets better as it learns google cloud ai blog">
+  <div class="meta">
+    
+    <span class="chip cat-A">A2 개발자 도구·API</span>
+    <span>Google Cloud AI Blog</span>
+    <span>· 12-09 02:00</span>
+    
+  </div>
+  <h3><a href="https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/" target="_blank" rel="noopener">구글, 수정이 맞는지 스스로 증명하는 버그 수정 에이전트</a></h3>
+  <p class="one">구글이 패치의 타당성을 검증하고 학습으로 개선되는 버그 수정 에이전트를 소개했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">구글 엔지니어링 임원들이 쓴 글이다. 버그를 자동으로 찾아도 팀이 그만큼 빨리 고치지 못하면 의미가 없다는 문제의식에서 출발한다. 앞서 공개한 제출 전 상시 스캔(맨티스)과 분류 시스템에 이어, 수정안을 스스로 검증하고 경험이 쌓이면서 나아지는 수정 에이전트로 마무리 단계를 닫는다는 내용이다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>보안 결함을 &#39;찾는&#39; 단계에서 &#39;고치는&#39; 단계까지 자동화가 넘어간다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>코드 수정 에이전트를 붙일 때 &#39;패치 생성&#39;과 함께 &#39;패치 검증 통과&#39; 조건을 CI에 필수로 걸어두는 구조를 참고하자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/" target="_blank" rel="noopener">원제: Building a bug-fixing agent that proves its patches and gets better as it learns ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A2" data-id="86b527b5621bba8f"
+  data-title="제미나이 에이전트, 파트너 플러그인 20여 종 연결 (Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors)" data-text="제미나이 에이전트, 파트너 플러그인 20여 종 연결 구글 클라우드가 제미나이 에이전트용 파트너 플러그인 20여 종과 커넥터 300여 개를 내놨다. bringing context to gemini agent: introducing 20+ partner plugins and 300+ connectors google cloud ai blog">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A2 개발자 도구·API</span>
+    <span>Google Cloud AI Blog</span>
+    <span>· 12-09 10:00</span>
+    
+  </div>
+  <h3><a href="https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/" target="_blank" rel="noopener">제미나이 에이전트, 파트너 플러그인 20여 종 연결</a></h3>
+  <p class="one">구글 클라우드가 제미나이 에이전트용 파트너 플러그인 20여 종과 커넥터 300여 개를 내놨다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">업무 데이터가 지라 이슈, 박스 파일, 데이터독 지표, 세일즈포스 고객 기록, 오라클 AI 데이터베이스 등으로 흩어져 있다는 문제의식이다. 구글 클라우드는 처음으로 제미나이 에이전트용 파트너 플러그인을 검증된 20여 종으로 시작하고, MCP(모델 컨텍스트 프로토콜) 커넥터 300여 개를 팀·엔터프라이즈 등급에서 첫날부터 지원한다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>사내 흩어진 업무 데이터를 한 에이전트가 보게 된다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>직접 만든 사내 연동이 있으면 MCP 커넥터로 교체 가능한지 먼저 목록을 대조해 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/" target="_blank" rel="noopener">원제: Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A3" data-id="8f15e3915103dea7"
+  data-title="구글, 업무용 AI 조수 &#39;제미나이 미니스&#39; 출시 (Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work)" data-text="구글, 업무용 ai 조수 &#39;제미나이 미니스&#39; 출시 구글이 dots·muse 같은 작은 업무 보조 ai 캐릭터들을 공개했다. google launches gemini minis, cute assistants like dots and muse meant to help you with work techcrunch ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A3 AI 제품·서비스</span>
+    <span>TechCrunch AI</span>
+    <span>· 12-09 23:30</span>
+    
+  </div>
+  <h3><a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" target="_blank" rel="noopener">구글, 업무용 AI 조수 &#39;제미나이 미니스&#39; 출시</a></h3>
+  <p class="one">구글이 Dots·Muse 같은 작은 업무 보조 AI 캐릭터들을 공개했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">구글이 제미나이 미니스라는 이름으로 작고 친근한 AI 도우미들을 선보였다. Dots, Muse 등 각각의 캐릭터가 있고, 업무를 돕는 용도라고 소개됐다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI 도구가 &#39;하나의 챗봇&#39;에서 역할별 조수로 쪼개진다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>범용 챗봇 하나 대신 역할을 좁힌 보조 에이전트 여러 개로 나누는 설계를 검토해 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" target="_blank" rel="noopener">원제: Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A3" data-id="c5b3763960225fcc"
+  data-title="오픈AI, 폭력 위험 대화에 개입 장치 추가 (OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others)" data-text="오픈ai, 폭력 위험 대화에 개입 장치 추가 챗gpt가 폭력에 지속적 관심을 보이는 대화를 경고·중단하고 계정 접근을 일시 차단한다. openai says chatgpt has new interventions for conversations involving a ‘risk of violence’ to others the verge ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A3 AI 제품·서비스</span>
+    <span>The Verge AI</span>
+    <span>· 12-10 08:19</span>
+    
+  </div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations" target="_blank" rel="noopener">오픈AI, 폭력 위험 대화에 개입 장치 추가</a></h3>
+  <p class="one">챗GPT가 폭력에 지속적 관심을 보이는 대화를 경고·중단하고 계정 접근을 일시 차단한다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">오픈AI는 &#39;폭력에 지속적이고 우려되는 관심을 보이는&#39; 대화에 대응하는 새 안전장치를 설명했다. 대화 중 자동 경고, 대화 종료, 계정 접근 일시 정지가 포함된다. 테스트에서 이 보호 기능이 켜진 계정은 타인에 대한 위해 가능성이 있다고 판단된 메시지를 43% 적게 보냈다고 밝혔다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI 서비스 운영에서 안전 장치가 기능이 아니라 기본이 된다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>자체 챗봇에도 차단만이 아니라 &#39;경고 → 종료 → 접근 제한&#39; 단계형 개입 로직을 설계해 두자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations" target="_blank" rel="noopener">원제: OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A4" data-id="7f2ce3f77421bb78"
+  data-title="허깅페이스 트렌딩에 Lumine2 올라 (LumineResearch/Lumine2 (HF 트렌딩))" data-text="허깅페이스 트렌딩에 lumine2 올라 이미지·텍스트를 함께 입력받는 lumine2가 좋아요 650, 다운로드 5,097을 기록했다. lumineresearch/lumine2 (hf 트렌딩) hf 트렌딩 모델">
+  <div class="meta">
+    
+    <span class="chip cat-A">A4 오픈소스</span>
+    <span>HF 트렌딩 모델</span>
+    <span>· 12-09 11:22</span>
+    
+  </div>
+  <h3><a href="https://huggingface.co/LumineResearch/Lumine2" target="_blank" rel="noopener">허깅페이스 트렌딩에 Lumine2 올라</a></h3>
+  <p class="one">이미지·텍스트를 함께 입력받는 Lumine2가 좋아요 650, 다운로드 5,097을 기록했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">LumineResearch의 Lumine2가 허깅페이스 트렌딩 목록에 올랐다. 작업 유형은 이미지와 텍스트를 받아 텍스트를 내놓는 방식이다. 현재 좋아요 650개, 다운로드 5,097건이 집계됐다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>이미지를 읽고 글로 답하는 공개 모델 수요가 계속 확인된다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>문서·화면 캡처를 읽어 답하는 기능이 필요하면 상용 API 비교군으로 이 공개 모델을 벤치마크해 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://huggingface.co/LumineResearch/Lumine2" target="_blank" rel="noopener">원제: LumineResearch/Lumine2 (HF 트렌딩) ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A5" data-id="ea44eb69e4ac62f2"
+  data-title="Kimi K3.1 Pro, 사이버 평가에서 클로드급 성능 주장 (Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges)" data-text="kimi k3.1 pro, 사이버 평가에서 클로드급 성능 주장 새 사이버 보안 테스트 환경에서 kimi k3.1 pro가 claude mythos 5와 비슷했다는 글이 화제다. kimi k3.1 pro performs comparably to claude mythos 5 on our new cyber ranges hacker news (ai, 100점+)">
+  <div class="meta">
+    
+    <span class="chip cat-A">A5 벤치마크·순위</span>
+    <span>Hacker News (AI, 100점+)</span>
+    <span>· 12-10 03:24</span>
+    <a class="hn" href="https://news.ycombinator.com/item?id=50826435" target="_blank" rel="noopener">HN 135점</a>
+  </div>
+  <h3><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener">Kimi K3.1 Pro, 사이버 평가에서 클로드급 성능 주장</a></h3>
+  <p class="one">새 사이버 보안 테스트 환경에서 Kimi K3.1 Pro가 Claude Mythos 5와 비슷했다는 글이 화제다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">해커뉴스에서 135점, 댓글 40개를 받은 글이다. 새로 만든 사이버 레인지(모의 공격·방어 실습 환경)에서 Kimi K3.1 Pro가 Claude Mythos 5와 견줄 만한 성능을 냈다는 내용이다. 작성자 측 자체 평가 결과로 보인다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>보안 영역에서도 모델 선택지가 가격 경쟁 구도로 간다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>보안 관련 작업에 모델을 쓸 계획이면 공개 벤치마크 대신 자사 과제로 구성한 자체 평가셋을 만들어 비교하자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener">원제: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges ↗</a></p>
+  
+</article>
+</div>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="group world">
+  <h2 class="sec">세상은 이렇게 변하고 있다 <small>AI 모델 밖에서 일어나는 변화</small></h2>
+  
+  <div class="catblock world-axis">
+    <div class="grid">
+<article class="card" data-cat="C2" data-id="820f0445307b15bd"
+  data-title="美 법무부, 메가스피드 엔비디아 칩 밀수 혐의 지목 (DOJ links Megaspeed to alleged Nvidia chip smuggling)" data-text="美 법무부, 메가스피드 엔비디아 칩 밀수 혐의 지목 법무부가 중국계 임원이 메가스피드를 위해 엔비디아 ai 칩을 중국으로 빼돌렸다고 주장했다. doj links megaspeed to alleged nvidia chip smuggling the verge ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip tag">인프라·에너지·지정학</span>
+    
+    <span>The Verge AI</span>
+    <span>· 12-09 04:40</span>
+    
+  </div>
+  <h3><a href="https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj" target="_blank" rel="noopener">美 법무부, 메가스피드 엔비디아 칩 밀수 혐의 지목</a></h3>
+  <p class="one">법무부가 중국계 임원이 메가스피드를 위해 엔비디아 AI 칩을 중국으로 빼돌렸다고 주장했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">오늘 공개된 수정 기소장은 기존 연방 사건에 메가스피드 관련 주장을 추가한 것이다. 이 사건에는 슈퍼마이크로 공동창업자 &#39;월리&#39; 랴오 등 다른 개인들도 포함돼 있다. 현재는 법무부의 주장 단계이며 유죄가 확정된 것은 아니다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI 칩 수출 규제 위반에 대한 법적 추궁이 기업 단위로 확대되고 있다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>고성능 GPU 조달·재판매 경로를 쓰는 경우 공급처의 수출 규제 준수 여부를 문서로 확인해 두는 게 안전하다.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj" target="_blank" rel="noopener">원제: DOJ links Megaspeed to alleged Nvidia chip smuggling ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="B2" data-id="b670df4065670c26"
+  data-title="Z세대·밀레니얼 40%, 선물 사기를 AI에 맡길 생각 (Gen Z, millennials turn to AI shopping to lower holiday stress)" data-text="z세대·밀레니얼 40%, 선물 사기를 ai에 맡길 생각 두 세대 모두 약 40%가 명절 선물 구매 전체를 ai에 맡길 의향이 있다고 답했다. gen z, millennials turn to ai shopping to lower holiday stress retail dive">
+  <div class="meta">
+    
+    <span class="chip tag">일상·소비</span>
+    
+    <span>Retail Dive</span>
+    <span>· 12-09 01:18</span>
+    
+  </div>
+  <h3><a href="https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/" target="_blank" rel="noopener">Z세대·밀레니얼 40%, 선물 사기를 AI에 맡길 생각</a></h3>
+  <p class="one">두 세대 모두 약 40%가 명절 선물 구매 전체를 AI에 맡길 의향이 있다고 답했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">조사에 따르면 Z세대와 밀레니얼 세대 각각 약 40%가 시즌 선물 고르기의 스트레스를 피하려 AI에 구매를 일임할 뜻을 보였다. 아직은 &#39;의향&#39; 단계지만, 쇼핑 과정에서 AI를 보조 도구로 쓰는 흐름이 뚜렷하다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>구매 결정 자체가 AI를 거치기 시작하면 판매 채널 설계가 바뀐다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>상품 데이터와 가격·재고 정보를 기계가 읽기 쉬운 형태로 노출해, AI 쇼핑 도구가 자사 상품을 집어낼 수 있게 해 두자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/" target="_blank" rel="noopener">원제: Gen Z, millennials turn to AI shopping to lower holiday stress ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="C2" data-id="fa6d7eb1bbe4a84b"
+  data-title="앤스로픽, 클로드의 암호 해독 연구 차단 (Anthropic blocks Claude from cybersecurity research that could crack encryption)" data-text="앤스로픽, 클로드의 암호 해독 연구 차단 앤스로픽이 클로드로 새 암호 해독 기법을 만드는 사용을 막기로 했다. anthropic blocks claude from cybersecurity research that could crack encryption the verge ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip tag">규칙·사회</span>
+    
+    <span>The Verge AI</span>
+    <span>· 12-09 06:31</span>
+    
+  </div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research" target="_blank" rel="noopener">앤스로픽, 클로드의 암호 해독 연구 차단</a></h3>
+  <p class="one">앤스로픽이 클로드로 새 암호 해독 기법을 만드는 사용을 막기로 했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">앤스로픽은 자사 모델이 암호 기술의 약점을 찾아내는 수준에 이르렀다며 이용 정책을 개정했다고 밝혔다. 암호 기술은 인터넷 보안의 근간이라, 새로운 또는 개선된 해독 방법 개발에 클로드를 쓰는 것을 막는 안전장치를 넣는다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI 성능이 올라갈수록 제공사가 용도 자체를 끊는 선택을 한다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>보안·암호 관련 기능을 클로드로 다루고 있다면 거부 응답 가능성을 전제로 예외 처리와 대체 흐름을 점검하자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research" target="_blank" rel="noopener">원제: Anthropic blocks Claude from cybersecurity research that could crack encryption ↗</a></p>
+  
+</article>
+</div>
+  </div>
+</section>
+
+
+
+<section class="box weekly-link">
+  <div class="label">주간 요약 — 11/30 ~ 12/06</div>
+  <h3><a href="../weekly/2026-W49.html">모델은 쏟아지고, 현장은 보안·통제로 옮겨간 한 주 →</a></h3>
+</section>
+
+
+</main>
+<footer class="wrap foot">
+  생성 2026-12-10 09:05 KST · 공식 RSS·API만 수집 · 원문 저작권은 각 출처에 있습니다
+</footer>
+<script src="../static/app.js?v=cda8c0e424"></script>
+</body>
+</html>
