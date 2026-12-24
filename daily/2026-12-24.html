@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>2026-12-24 · 오늘 소식 · 최소한의 AI 뉴스</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../static/style.css?v=cda8c0e424">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="../index.html"><span class="logo">AI</span> 최소한의 AI 뉴스</a>
+    <nav>
+      <a href="../index.html">오늘</a>
+      <a href="../weekly/2026-W51.html">주간 요약</a>
+      <a href="../archive.html">지난 소식</a>
+      <a href="../sources.html">소스 현황</a>
+      <button class="theme" type="button" aria-label="테마 전환" onclick="toggleTheme()">◐</button>
+    </nav>
+  </div>
+  
+  <div class="wrap viewbar" role="tablist" aria-label="보기 선택">
+    <a role="tab" href="../daily/2026-12-24.html" class="on" aria-selected="true">오늘 소식</a><a role="tab" href="../peers/index.html" class="" aria-selected="false">숙박업계 AI 현황판</a>
+  </div>
+  
+</header>
+<main class="wrap">
+
+
+
+
+<section class="hero">
+  <div class="date-nav">
+    <a href="../daily/2026-12-23.html">← 2026-12-23</a>
+    <span class="date">2026-12-24 · 오늘 소식</span>
+    <span></span>
+  </div>
+  <h1>모델 교체가 연동을 깨고, 플랫폼은 외부 AI에 문을 열다</h1>
+  
+  <div class="tldr">
+    <div class="label">바쁘면 이것만 — 오늘 3줄 요약</div>
+    <ol><li>Claude 5.6에서 JSON 형식 보장이 빠졌다 → 기존 연동이 깨지고 실패분도 과금된다</li><li>OpenAI가 취약점을 찾고 고치는 보안 모델을 공개 → 같은 도구를 공격자도 쥔다</li><li>아마존이 외부 쇼핑봇 Instinct를 조건부로 허용 → 남의 AI가 내 매장에서 대신 산다</li></ol>
+  </div>
+  
+  <p class="sub">후보 245건 중 16건을 골랐어요 · 소스 134/137 정상
+    · 요약 Claude Code
+    </p>
+
+  
+</section>
+
+
+<section>
+  <h2 class="sec">오늘의 핵심 <small>한 줄씩만 읽어도 됩니다</small></h2>
+  <div class="grid top">
+    
+<article class="card full" data-cat="A2" data-id="a1fa4feb96a2c9f4"
+  data-title="&#34;Claude 5.6, JSON 보장 사라지고 실패해도 과금&#34; (Claude 5.6 kills guaranteed JSON outputs and bills you when it fails)" data-text="&#34;claude 5.6, json 보장 사라지고 실패해도 과금&#34; claude 5.6에서 json 출력 보장이 빠졌다는 개발자 글이 hn 551점. claude 5.6 kills guaranteed json outputs and bills you when it fails hacker news (ai, 100점+)">
+  <div class="meta">
+    
+    <span class="chip cat-A">A2 개발자 도구·API</span>
+    <span>Hacker News (AI, 100점+)</span>
+    <span>· 12-23 22:19</span>
+    <a class="hn" href="https://news.ycombinator.com/item?id=51022703" target="_blank" rel="noopener">HN 566점</a>
+  </div>
+  <h3><a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html" target="_blank" rel="noopener">&#34;Claude 5.6, JSON 보장 사라지고 실패해도 과금&#34;</a></h3>
+  <p class="one">Claude 5.6에서 JSON 출력 보장이 빠졌다는 개발자 글이 HN 551점.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">Claude 5.6이 정해진 형식(JSON)으로 답을 반드시 내주던 기능을 없앴고, 형식이 틀려도 요금은 청구된다는 주장이 올라왔다. Hacker News에서 551점·댓글 169개로 크게 번졌다. Anthropic 측 공식 설명은 글에 담기지 않았다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>모델 교체 한 번에 기존 연동이 깨지고 비용은 그대로 나갈 수 있다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>출력 형식 검증과 재시도 로직을 앱 쪽에 두고, 실패 호출의 토큰 비용을 따로 집계하라.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html" target="_blank" rel="noopener">원제: Claude 5.6 kills guaranteed JSON outputs and bills you when it fails ↗</a></p>
+  
+</article>
+
+<article class="card full" data-cat="A1" data-id="3c3a69c23a1d1d00"
+  data-title="OpenAI, 취약점 찾고 패치하는 보안 모델 공개 (OpenAI Unveils Cyber Model That Finds Exploits and Patches Software)" data-text="openai, 취약점 찾고 패치하는 보안 모델 공개 gpt-6.2 cyber가 펌웨어·컴파일된 프로그램의 취약점을 찾고 패치를 시험한다. openai unveils cyber model that finds exploits and patches software small business trends">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A1 모델 출시·업데이트</span>
+    <span>Small Business Trends</span>
+    <span>· 12-23 00:12</span>
+    
+  </div>
+  <h3><a href="https://smallbiztrends.com/openai-unveils-cyber-model-that-finds-exploits-and-patches-software/" target="_blank" rel="noopener">OpenAI, 취약점 찾고 패치하는 보안 모델 공개</a></h3>
+  <p class="one">GPT-6.2 Cyber가 펌웨어·컴파일된 프로그램의 취약점을 찾고 패치를 시험한다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">OpenAI가 보안 전용 모델 GPT-6.2 Cyber를 내놨다. 소스코드가 없는 펌웨어나 빌드된 소프트웨어까지 분석해 약점을 찾고 수정안을 테스트한다. 아직 제한적으로만 공개되며, 공격에도 쓰일 수 있는 양면성이 지적된다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>보안 점검을 외주 없이 돌릴 길이 열리지만, 공격자도 같은 도구를 쥔다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>접근 권한이 생기면 자체 서비스의 바이너리부터 돌려 보고, 결과는 사람이 재검증하라.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://smallbiztrends.com/openai-unveils-cyber-model-that-finds-exploits-and-patches-software/" target="_blank" rel="noopener">원제: OpenAI Unveils Cyber Model That Finds Exploits and Patches Software ↗</a></p>
+  
+</article>
+
+<article class="card full" data-cat="A3" data-id="89598eae2cd23ba9"
+  data-title="아마존, 외부 쇼핑봇 Instinct와 손잡다 (Amazon finds an outside shopping bot it can live with)" data-text="아마존, 외부 쇼핑봇 instinct와 손잡다 아마존이 ai 에이전트 플랫폼 instinct와 제휴, 결제는 alexa로 한다. amazon finds an outside shopping bot it can live with cx dive">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A3 AI 제품·서비스</span>
+    <span>CX Dive</span>
+    <span>· 12-23 21:00</span>
+    
+  </div>
+  <h3><a href="https://www.customerexperiencedive.com/news/amazon-finds-an-outside-shopping-bot-it-can-live-with/886617/" target="_blank" rel="noopener">아마존, 외부 쇼핑봇 Instinct와 손잡다</a></h3>
+  <p class="one">아마존이 AI 에이전트 플랫폼 Instinct와 제휴, 결제는 Alexa로 한다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">그동안 외부 쇼핑 AI를 막아 온 아마존이 의외의 제휴를 맺었다. Instinct의 AI 에이전트가 상품을 찾아 주되, 고객은 &#39;Alexa for Shopping&#39;을 거쳐 결제해야 한다. 결제 길목은 아마존이 그대로 쥐는 구조다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>플랫폼이 외부 AI 구매대행을 조건부로 받아들이기 시작했다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>커머스 연동 시 탐색과 결제를 분리한 이 방식이 제휴 조건의 표준이 될지 보라.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.customerexperiencedive.com/news/amazon-finds-an-outside-shopping-bot-it-can-live-with/886617/" target="_blank" rel="noopener">원제: Amazon finds an outside shopping bot it can live with ↗</a></p>
+  <p class="also">같은 소식: <a href="https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/" target="_blank" rel="noopener">Retail Dive</a></p>
+</article>
+
+<article class="card full" data-cat="B2" data-id="d57ecdf0f24fefad"
+  data-title="금융사 2026 IT 투자 1순위는 AI, 과제는 비용 (AI ruled tech investments for financial services firms in 2026)" data-text="금융사 2026 it 투자 1순위는 ai, 과제는 비용 금융사 it 투자에서 ai가 1위, 비용 억제책으로 모델 라우팅 확산 ai ruled tech investments for financial services firms in 2026 cio dive">
+  <div class="meta">
+    
+    <span class="chip cat-B">B2 산업별 적용</span>
+    <span>CIO Dive</span>
+    <span>· 12-23 03:23</span>
+    
+  </div>
+  <h3><a href="https://www.ciodive.com/news/ai-ruled-tech-investments-financial-services-firms-2026/886604/" target="_blank" rel="noopener">금융사 2026 IT 투자 1순위는 AI, 과제는 비용</a></h3>
+  <p class="one">금융사 IT 투자에서 AI가 1위, 비용 억제책으로 모델 라우팅 확산</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">CIO 다이브에 따르면 2026년 금융 서비스 기업의 기술 투자에서 AI가 가장 큰 비중을 차지했다. 광범위한 도입 이후 비용이 올라가자 IT 책임자들은 모델 라우팅, 즉 질문 난이도에 따라 비싼 모델과 싼 모델을 나눠 쓰는 방식에 기대고 있다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>도입 경쟁은 끝났고 이제 같은 결과를 더 싸게 내는 쪽이 이긴다</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>쉬운 요청은 소형 모델로, 어려운 요청만 상위 모델로 보내는 라우팅 계층을 넣고 요청당 비용을 로그로 남겨 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.ciodive.com/news/ai-ruled-tech-investments-financial-services-firms-2026/886604/" target="_blank" rel="noopener">원제: AI ruled tech investments for financial services firms in 2026 ↗</a></p>
+  
+</article>
+
+<article class="card full" data-cat="B2" data-id="cc5cb1123ac31cf7"
+  data-title="사람이 끼지 않는 학교, 알파스쿨의 AI 수업 (No human in the loop)" data-text="사람이 끼지 않는 학교, 알파스쿨의 ai 수업 알파스쿨 소유주가 ai 학습 제품 &#39;타임백&#39;을 최고작이라 주장 no human in the loop the verge ai">
+  <div class="meta">
+    
+    <span class="chip cat-B">B2 산업별 적용</span>
+    <span>The Verge AI</span>
+    <span>· 12-23 21:00</span>
+    
+  </div>
+  <h3><a href="https://www.theverge.com/features/1055139/no-human-in-the-loop" target="_blank" rel="noopener">사람이 끼지 않는 학교, 알파스쿨의 AI 수업</a></h3>
+  <p class="one">알파스쿨 소유주가 AI 학습 제품 &#39;타임백&#39;을 최고작이라 주장</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">더 버지가 AI 기반 학습 제품 &#39;타임백&#39;과 이를 쓰는 사립학교 알파스쿨을 다뤘다. 소유주 조 리먼트는 2025년 8월 콜로서스 인터뷰에서 타임백을 &#34;40년 통틀어 내가 만든 최고의 제품&#34;이라고 말했고, 알파스쿨 측은 현행 K-12 교육 모델을 무용지물로 만든다고 주장한다. 기사는 재학생 가정이 대체로 부유하다는 점도 짚는다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI가 사람 감독 없이 돌아가는 서비스를 어디까지 맡길지 묻는 사례</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>사람 검토 없이 돌아가는 기능을 만든다면, 결과가 틀렸을 때 누가 책임지고 어떻게 되돌리는지부터 설계에 넣자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.theverge.com/features/1055139/no-human-in-the-loop" target="_blank" rel="noopener">원제: No human in the loop ↗</a></p>
+  
+</article>
+
+    
+<article class="card full" data-cat="C7" data-id="80c5bebec391fb8d"
+  data-title="Royalton Hotels &amp; Resorts, AI 컨시어지(투숙객 문의·요청 응대) (Royalton Hotels &amp; Resorts to expand recently launched AI concierge in new year)" data-text="royalton hotels &amp; resorts, ai 컨시어지(투숙객 문의·요청 응대) royalton hotels &amp; resorts가 멕시코·자메이카·도미니카공화국 전 지점에서 쓰고 있는 ai 컨시어지 &#39;ryly.ai&#39;를 새해에 전체 포트폴리오로 확대하겠다고 밝혔다. royalton hotels &amp; resorts to expand recently launched ai concierge in new year 검색 · hotel ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip tag">숙박업계 AI</span>
+    
+    <span>검색 · hotel AI</span>
+    <span>· 12-23 15:28</span>
+    
+  </div>
+  <h3><a href="https://www.paxnews.com/news/hotel/royalton-hotels-resorts-expand-recently-launched-ai-concierge-new-year" target="_blank" rel="noopener">Royalton Hotels &amp; Resorts, AI 컨시어지(투숙객 문의·요청 응대)</a></h3>
+  <p class="one">Royalton Hotels &amp; Resorts가 멕시코·자메이카·도미니카공화국 전 지점에서 쓰고 있는 AI 컨시어지 &#39;ryly.ai&#39;를 새해에 전체 포트폴리오로 확대하겠다고 밝혔다.</p>
+  
+  
+  
+  <div class="fold">
+    
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>리조트 체인이 AI 컨시어지를 시범이 아닌 전 지점 표준 접점으로 올리는 사례로, 프런트·컨시어지 인력 배치 기준이 달라진다.</dd></div>
+      
+      
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.paxnews.com/news/hotel/royalton-hotels-resorts-expand-recently-launched-ai-concierge-new-year" target="_blank" rel="noopener">원제: Royalton Hotels &amp; Resorts to expand recently launched AI concierge in new year ↗</a></p>
+  <p class="also">같은 소식: <a href="https://www.traveldailynews.com/technology/royalton-ai-concierge/" target="_blank" rel="noopener">기사 1</a></p>
+</article>
+
+  </div>
+</section>
+
+
+
+
+<section class="tools">
+  <input class="js-q" type="search" placeholder="오늘 소식 검색" aria-label="검색">
+  <div class="chips js-chips">
+    <button class="on" data-f="all">전체</button>
+    
+    <button data-f="B1">B1 기업 도입 사례 <small>2</small></button>
+    
+    <button data-f="B2">B2 산업별 적용 <small>2</small></button>
+    
+    <button data-f="B3">B3 국내 사례 <small>1</small></button>
+    
+    <button data-f="B4">B4 실패·사고 사례 <small>1</small></button>
+    
+    <button data-f="C2">C2 규제·정책 <small>1</small></button>
+    
+    <button data-f="C1">C1 투자·M&amp;A <small>1</small></button>
+    
+    <button data-f="A1">A1 모델 출시·업데이트 <small>2</small></button>
+    
+    <button data-f="A2">A2 개발자 도구·API <small>2</small></button>
+    
+    <button data-f="A3">A3 AI 제품·서비스 <small>2</small></button>
+    
+    <button data-f="A4">A4 오픈소스 <small>1</small></button>
+    
+    <button data-f="A5">A5 벤치마크·순위 <small>1</small></button>
+    
+  </div>
+</section>
+
+
+
+
+
+<section class="group">
+  <h2 class="sec">AI로 효과 본 사례 — 모든 산업 <small>제목만 훑어보세요</small></h2>
+  
+  <div class="catblock">
+    <div class="grid">
+<article class="card" data-cat="B1" data-id="8426a1b67f6dce7d"
+  data-title="주오라, 운영 기록만으로 에이전트 모델 교체 (Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI)" data-text="주오라, 운영 기록만으로 에이전트 모델 교체 주오라가 장애 분류 에이전트를 오픈 모델로 바꿔 p2 재현율 45.3%→93.3% zuora closes the agent optimization loop: turning production traces for agentic rl with amazon bedrock agentcore and amazon sagemaker ai aws machine learning blog">
+  <div class="meta">
+    
+    <span class="chip cat-B">B1 기업 도입 사례</span>
+    <span>AWS Machine Learning Blog</span>
+    <span>· 12-23 08:26</span>
+    
+  </div>
+  <h3><a href="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/" target="_blank" rel="noopener">주오라, 운영 기록만으로 에이전트 모델 교체</a></h3>
+  <p class="one">주오라가 장애 분류 에이전트를 오픈 모델로 바꿔 P2 재현율 45.3%→93.3%</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">주오라는 당직 장애 분류(인시던트 트리아지) 에이전트를 클로드 소네트 4.5에서 공개 가중치 모델 Qwen3.6-27B로 옮겼다. 사람이 정답을 붙인 데이터 없이, 실제 운영 중 남은 실행 기록(프로덕션 트레이스)만 썼다. 아마존 베드록 에이전트코어 최적화와 세이지메이커 AI의 여러 턴 강화학습을 조합해 실서비스 섀도 트래픽에서 측정했다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>사람이 데이터를 따로 붙이지 않아도 쓰던 기록만으로 성능을 끌어올릴 수 있다</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>에이전트 실행 트레이스를 지금부터 저장해 두면, 나중에 저비용 모델로 갈아탈 때 학습 데이터로 쓸 수 있다.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/" target="_blank" rel="noopener">원제: Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="B1" data-id="7961b417b7e529af"
+  data-title="앤트로픽 내부, 에이전트 수만 개가 일한다 (Inside Anthropic, AI agents run the show and humans try to catch up)" data-text="앤트로픽 내부, 에이전트 수만 개가 일한다 앤트로픽 사내를 수만 개 에이전트가 돌리고 사람이 따라잡는 중 inside anthropic, ai agents run the show and humans try to catch up techcrunch ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-B">B1 기업 도입 사례</span>
+    <span>TechCrunch AI</span>
+    <span>· 12-24 03:51</span>
+    
+  </div>
+  <h3><a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/" target="_blank" rel="noopener">앤트로픽 내부, 에이전트 수만 개가 일한다</a></h3>
+  <p class="one">앤트로픽 사내를 수만 개 에이전트가 돌리고 사람이 따라잡는 중</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">테크크런치가 앤트로픽 직원 증언과, 이 회사 내부에 들어가 관찰한 독립 연구자들의 보고서 두 건을 전했다. 수만 개 규모의 에이전트가 업무를 돌리고 사람은 그 속도를 따라잡으려 애쓰는 상태라는 내용이다. 기사에서는 앤트로픽을 첫 상장 AI 기업으로 소개했다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI를 만드는 회사가 먼저 바꾼 일하는 방식이 곧 다른 회사의 기준이 된다</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>사람이 검토 병목이 되는 지점을 먼저 찾아, 에이전트 산출물의 리뷰 단위를 묶거나 자동 검증을 붙여 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/" target="_blank" rel="noopener">원제: Inside Anthropic, AI agents run the show and humans try to catch up ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="B2" data-id="d57ecdf0f24fefad"
+  data-title="금융사 2026 IT 투자 1순위는 AI, 과제는 비용 (AI ruled tech investments for financial services firms in 2026)" data-text="금융사 2026 it 투자 1순위는 ai, 과제는 비용 금융사 it 투자에서 ai가 1위, 비용 억제책으로 모델 라우팅 확산 ai ruled tech investments for financial services firms in 2026 cio dive">
+  <div class="meta">
+    
+    <span class="chip cat-B">B2 산업별 적용</span>
+    <span>CIO Dive</span>
+    <span>· 12-23 03:23</span>
+    
+  </div>
+  <h3><a href="https://www.ciodive.com/news/ai-ruled-tech-investments-financial-services-firms-2026/886604/" target="_blank" rel="noopener">금융사 2026 IT 투자 1순위는 AI, 과제는 비용</a></h3>
+  <p class="one">금융사 IT 투자에서 AI가 1위, 비용 억제책으로 모델 라우팅 확산</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">CIO 다이브에 따르면 2026년 금융 서비스 기업의 기술 투자에서 AI가 가장 큰 비중을 차지했다. 광범위한 도입 이후 비용이 올라가자 IT 책임자들은 모델 라우팅, 즉 질문 난이도에 따라 비싼 모델과 싼 모델을 나눠 쓰는 방식에 기대고 있다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>도입 경쟁은 끝났고 이제 같은 결과를 더 싸게 내는 쪽이 이긴다</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>쉬운 요청은 소형 모델로, 어려운 요청만 상위 모델로 보내는 라우팅 계층을 넣고 요청당 비용을 로그로 남겨 보자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.ciodive.com/news/ai-ruled-tech-investments-financial-services-firms-2026/886604/" target="_blank" rel="noopener">원제: AI ruled tech investments for financial services firms in 2026 ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="B2" data-id="cc5cb1123ac31cf7"
+  data-title="사람이 끼지 않는 학교, 알파스쿨의 AI 수업 (No human in the loop)" data-text="사람이 끼지 않는 학교, 알파스쿨의 ai 수업 알파스쿨 소유주가 ai 학습 제품 &#39;타임백&#39;을 최고작이라 주장 no human in the loop the verge ai">
+  <div class="meta">
+    
+    <span class="chip cat-B">B2 산업별 적용</span>
+    <span>The Verge AI</span>
+    <span>· 12-23 21:00</span>
+    
+  </div>
+  <h3><a href="https://www.theverge.com/features/1055139/no-human-in-the-loop" target="_blank" rel="noopener">사람이 끼지 않는 학교, 알파스쿨의 AI 수업</a></h3>
+  <p class="one">알파스쿨 소유주가 AI 학습 제품 &#39;타임백&#39;을 최고작이라 주장</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">더 버지가 AI 기반 학습 제품 &#39;타임백&#39;과 이를 쓰는 사립학교 알파스쿨을 다뤘다. 소유주 조 리먼트는 2025년 8월 콜로서스 인터뷰에서 타임백을 &#34;40년 통틀어 내가 만든 최고의 제품&#34;이라고 말했고, 알파스쿨 측은 현행 K-12 교육 모델을 무용지물로 만든다고 주장한다. 기사는 재학생 가정이 대체로 부유하다는 점도 짚는다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI가 사람 감독 없이 돌아가는 서비스를 어디까지 맡길지 묻는 사례</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>사람 검토 없이 돌아가는 기능을 만든다면, 결과가 틀렸을 때 누가 책임지고 어떻게 되돌리는지부터 설계에 넣자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.theverge.com/features/1055139/no-human-in-the-loop" target="_blank" rel="noopener">원제: No human in the loop ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="B3" data-id="8f05905d29465d08"
+  data-title="바운드포, 화장품 불량 검사 AI 학습 2주로 (화장품 패키지는 한 달마다 바뀌는데 AI 학습은 석 달…바운드포의 해법)" data-text="바운드포, 화장품 불량 검사 ai 학습 2주로 아모레퍼시픽 라인 불량 선별 ai 학습을 통상 3개월에서 2주에 완료 화장품 패키지는 한 달마다 바뀌는데 ai 학습은 석 달…바운드포의 해법 바이라인네트워크">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-B">B3 국내 사례</span>
+    <span>바이라인네트워크</span>
+    <span>· 12-23 10:31</span>
+    
+  </div>
+  <h3><a href="https://byline.network/2026/12/93049203748/" target="_blank" rel="noopener">바운드포, 화장품 불량 검사 AI 학습 2주로</a></h3>
+  <p class="one">아모레퍼시픽 라인 불량 선별 AI 학습을 통상 3개월에서 2주에 완료</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">화장품 공장은 시즌·캐릭터 협업에 따라 패키지가 한 달 단위로 바뀌고, 외형이 바뀌면 불량품 선별 AI도 새로 학습해야 한다. 보통 데이터 파이프라인 구축과 학습에 3개월이 걸려 학습이 끝나기 전에 신제품이 라인에 오르기도 한다. 데이터 위탁생산 기업 바운드포는 필요한 데이터 범위를 정의하고 확보·가공해 적용하는 방식으로 이 과정을 줄였다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>제품이 자주 바뀌는 현장에서 AI가 뒤처지지 않게 만드는 방법</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>재학습 주기가 제품 교체 주기보다 길지 점검하고, 데이터 수집·가공 단계를 반복 가능한 파이프라인으로 떼어 내자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://byline.network/2026/12/93049203748/" target="_blank" rel="noopener">원제: 화장품 패키지는 한 달마다 바뀌는데 AI 학습은 석 달…바운드포의 해법 ↗</a></p>
+  
+</article>
+</div>
+  </div>
+</section>
+
+
+
+
+<section class="group">
+  <h2 class="sec">시장 움직임 — 사고·규제·투자 <small>제목만 훑어보세요</small></h2>
+  
+  <div class="catblock">
+    <div class="grid">
+<article class="card" data-cat="B4" data-id="a7524814d28b6aa7"
+  data-title="클라우드플레어, 12월 침해 대응 요청 30배 (Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off)" data-text="클라우드플레어, 12월 침해 대응 요청 30배 ai 해킹 확산으로 12월 사이버공격 대응 문의가 3,000% 늘었다고 보고 cloudflare reports 3,000% jump in cyberattack response calls in december as ai hacking takes off techcrunch ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-B">B4 실패·사고 사례</span>
+    <span>TechCrunch AI</span>
+    <span>· 12-24 01:43</span>
+    
+  </div>
+  <h3><a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/" target="_blank" rel="noopener">클라우드플레어, 12월 침해 대응 요청 30배</a></h3>
+  <p class="one">AI 해킹 확산으로 12월 사이버공격 대응 문의가 3,000% 늘었다고 보고</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">클라우드플레어가 12월 사이버공격 대응 요청이 3,000% 급증했다고 밝혔다. AI 기반 해킹 도구로 국가 배후 세력을 포함한 공격자들이 캠페인 속도를 높이고, 그동안 방치됐던 보안 취약점을 파고들고 있다는 설명이다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>공격 비용이 내려가 중소 조직도 표적이 된다</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>미패치 의존성과 노출된 관리자 엔드포인트부터 점검하고, 침해 대응 연락 체계를 문서로 정리해 두자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/" target="_blank" rel="noopener">원제: Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="C2" data-id="817f3317d116ac41"
+  data-title="&#34;Claude Opus 5.6, 기본값이 데이터 보관&#34; (Claude Opus 5.6 requires data retention by default)" data-text="&#34;claude opus 5.6, 기본값이 데이터 보관&#34; 기본 설정상 대화 데이터가 보관된다는 글이 해커뉴스 316점 claude opus 5.6 requires data retention by default hacker news (ai, 100점+)">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-C">C2 규제·정책</span>
+    <span>Hacker News (AI, 100점+)</span>
+    <span>· 12-23 02:21</span>
+    <a class="hn" href="https://news.ycombinator.com/item?id=51009951" target="_blank" rel="noopener">HN 661점</a>
+  </div>
+  <h3><a href="https://claude.com/changelog/claude-opus-5-6-data-retention" target="_blank" rel="noopener">&#34;Claude Opus 5.6, 기본값이 데이터 보관&#34;</a></h3>
+  <p class="one">기본 설정상 대화 데이터가 보관된다는 글이 해커뉴스 316점</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">Claude Opus 5.6이 기본적으로 데이터 보관을 요구한다는 글이 해커뉴스에서 316점, 댓글 176개를 기록했다. 모델 성능보다 기본 설정과 데이터 처리 방식이 논쟁의 중심이 된 사례다. 글에 담긴 구체적 조건은 원문 확인이 필요하다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>기본 설정 하나가 회사 데이터 정책을 흔들 수 있다</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>사내 도입 전 사용 중인 모델의 데이터 보관·학습 옵션 기본값을 플랜별로 확인하고 계약 조건과 대조하자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://claude.com/changelog/claude-opus-5-6-data-retention" target="_blank" rel="noopener">원제: Claude Opus 5.6 requires data retention by default ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="C1" data-id="0251d1837cc1f67c"
+  data-title="SAP, 피그먼트 인수로 AI 역량 보강 (SAP sets out to boost AI capabilities with Pigment acquisition)" data-text="sap, 피그먼트 인수로 ai 역량 보강 sap가 기업계획 소프트웨어 피그먼트를 인수해 ai 전략을 보강 sap sets out to boost ai capabilities with pigment acquisition cio dive">
+  <div class="meta">
+    
+    <span class="chip cat-C">C1 투자·M&amp;A</span>
+    <span>CIO Dive</span>
+    <span>· 12-23 05:01</span>
+    
+  </div>
+  <h3><a href="https://www.ciodive.com/news/sap-aims-aquire-pigment/886633/" target="_blank" rel="noopener">SAP, 피그먼트 인수로 AI 역량 보강</a></h3>
+  <p class="one">SAP가 기업계획 소프트웨어 피그먼트를 인수해 AI 전략을 보강</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">ERP(전사적 자원관리) 대기업 SAP가 피그먼트 인수에 나섰다. 클라우드 제품군을 다진 뒤 기업용 AI 전략을 가다듬어 온 흐름의 연장선으로, 소프트웨어 시장 변화에 맞춘 행보로 설명된다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>ERP 대형사가 AI를 붙일 영역으로 &#39;계획·예측&#39;을 택했다</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>SAP 스택을 쓴다면 계획·예측 모듈이 어떻게 통합될지 로드맵 공지를 주시하자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.ciodive.com/news/sap-aims-aquire-pigment/886633/" target="_blank" rel="noopener">원제: SAP sets out to boost AI capabilities with Pigment acquisition ↗</a></p>
+  
+</article>
+</div>
+  </div>
+</section>
+
+
+
+
+<section class="group">
+  <h2 class="sec">기술·제품 <small>제목만 훑어보세요</small></h2>
+  
+  <div class="catblock">
+    <div class="grid">
+<article class="card" data-cat="A1" data-id="634cdff1e0778e35"
+  data-title="Anthropic, 새 Claude에 수학·AI 학습 지원 차단 (Claude is refusing to do a ton of math now)" data-text="anthropic, 새 claude에 수학·ai 학습 지원 차단 claude opus·sonnet 5.6 출시와 동시에 일부 요청 거부 장치가 걸렸다. claude is refusing to do a ton of math now the verge ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A1 모델 출시·업데이트</span>
+    <span>The Verge AI</span>
+    <span>· 12-24 00:13</span>
+    
+  </div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now" target="_blank" rel="noopener">Anthropic, 새 Claude에 수학·AI 학습 지원 차단</a></h3>
+  <p class="one">Claude Opus·Sonnet 5.6 출시와 동시에 일부 요청 거부 장치가 걸렸다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">Anthropic은 월요일 Claude Opus 5.6과 Sonnet 5.6을 공개했다. 회사 설명으로는 역대 가장 똑똑한 모델이라 &#39;보수적인&#39; 안전장치를 함께 넣었고, 새 AI 모델의 사전학습(기초 학습 단계)을 돕는 일은 막았다. 그 결과 상당수 수학 요청도 거부되고 있다고 보도됐다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>성능 좋은 모델일수록 쓸 수 있는 범위가 좁아질 수 있다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>업그레이드 전에 기존 수학·모델학습 관련 프롬프트가 거부되는지 먼저 돌려 보라.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now" target="_blank" rel="noopener">원제: Claude is refusing to do a ton of math now ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A1" data-id="3c3a69c23a1d1d00"
+  data-title="OpenAI, 취약점 찾고 패치하는 보안 모델 공개 (OpenAI Unveils Cyber Model That Finds Exploits and Patches Software)" data-text="openai, 취약점 찾고 패치하는 보안 모델 공개 gpt-6.2 cyber가 펌웨어·컴파일된 프로그램의 취약점을 찾고 패치를 시험한다. openai unveils cyber model that finds exploits and patches software small business trends">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A1 모델 출시·업데이트</span>
+    <span>Small Business Trends</span>
+    <span>· 12-23 00:12</span>
+    
+  </div>
+  <h3><a href="https://smallbiztrends.com/openai-unveils-cyber-model-that-finds-exploits-and-patches-software/" target="_blank" rel="noopener">OpenAI, 취약점 찾고 패치하는 보안 모델 공개</a></h3>
+  <p class="one">GPT-6.2 Cyber가 펌웨어·컴파일된 프로그램의 취약점을 찾고 패치를 시험한다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">OpenAI가 보안 전용 모델 GPT-6.2 Cyber를 내놨다. 소스코드가 없는 펌웨어나 빌드된 소프트웨어까지 분석해 약점을 찾고 수정안을 테스트한다. 아직 제한적으로만 공개되며, 공격에도 쓰일 수 있는 양면성이 지적된다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>보안 점검을 외주 없이 돌릴 길이 열리지만, 공격자도 같은 도구를 쥔다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>접근 권한이 생기면 자체 서비스의 바이너리부터 돌려 보고, 결과는 사람이 재검증하라.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://smallbiztrends.com/openai-unveils-cyber-model-that-finds-exploits-and-patches-software/" target="_blank" rel="noopener">원제: OpenAI Unveils Cyber Model That Finds Exploits and Patches Software ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A2" data-id="a1fa4feb96a2c9f4"
+  data-title="&#34;Claude 5.6, JSON 보장 사라지고 실패해도 과금&#34; (Claude 5.6 kills guaranteed JSON outputs and bills you when it fails)" data-text="&#34;claude 5.6, json 보장 사라지고 실패해도 과금&#34; claude 5.6에서 json 출력 보장이 빠졌다는 개발자 글이 hn 551점. claude 5.6 kills guaranteed json outputs and bills you when it fails hacker news (ai, 100점+)">
+  <div class="meta">
+    
+    <span class="chip cat-A">A2 개발자 도구·API</span>
+    <span>Hacker News (AI, 100점+)</span>
+    <span>· 12-23 22:19</span>
+    <a class="hn" href="https://news.ycombinator.com/item?id=51022703" target="_blank" rel="noopener">HN 566점</a>
+  </div>
+  <h3><a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html" target="_blank" rel="noopener">&#34;Claude 5.6, JSON 보장 사라지고 실패해도 과금&#34;</a></h3>
+  <p class="one">Claude 5.6에서 JSON 출력 보장이 빠졌다는 개발자 글이 HN 551점.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">Claude 5.6이 정해진 형식(JSON)으로 답을 반드시 내주던 기능을 없앴고, 형식이 틀려도 요금은 청구된다는 주장이 올라왔다. Hacker News에서 551점·댓글 169개로 크게 번졌다. Anthropic 측 공식 설명은 글에 담기지 않았다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>모델 교체 한 번에 기존 연동이 깨지고 비용은 그대로 나갈 수 있다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>출력 형식 검증과 재시도 로직을 앱 쪽에 두고, 실패 호출의 토큰 비용을 따로 집계하라.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html" target="_blank" rel="noopener">원제: Claude 5.6 kills guaranteed JSON outputs and bills you when it fails ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A2" data-id="0421ea39a5d6d62a"
+  data-title="OpenAI가 말하는 새 코딩 모드 3종 활용법 (OpenAI Best Practices for Persistent Mode, Skydive and Dots)" data-text="openai가 말하는 새 코딩 모드 3종 활용법 openai 개발자경험 리드가 persistent mode·skydive·dots를 설명했다. openai best practices for persistent mode, skydive and dots latent space">
+  <div class="meta">
+    
+    <span class="chip cat-A">A2 개발자 도구·API</span>
+    <span>Latent Space</span>
+    <span>· 12-24 00:00</span>
+    
+  </div>
+  <h3><a href="https://latent.space/p/openai-agentic-modes/" target="_blank" rel="noopener">OpenAI가 말하는 새 코딩 모드 3종 활용법</a></h3>
+  <p class="one">OpenAI 개발자경험 리드가 Persistent Mode·Skydive·Dots를 설명했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">Latent Space 인터뷰에 OpenAI 개발자경험 책임자 Vaibhav &#39;VB&#39; Srivastav가 나왔다. 에이전트형 코딩(AI가 스스로 작업을 이어가는 방식)에서 쓰는 세 가지 새 상호작용 모드와 권장 사용법을 다뤘다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>코딩 도구를 쓰는 방식 자체가 바뀌면 팀 작업 흐름도 손봐야 한다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>세 모드를 각각 작은 리포에 적용해 보고 어떤 작업 단위에 맞는지 팀 규칙으로 정리하라.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://latent.space/p/openai-agentic-modes/" target="_blank" rel="noopener">원제: OpenAI Best Practices for Persistent Mode, Skydive and Dots ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A3" data-id="89598eae2cd23ba9"
+  data-title="아마존, 외부 쇼핑봇 Instinct와 손잡다 (Amazon finds an outside shopping bot it can live with)" data-text="아마존, 외부 쇼핑봇 instinct와 손잡다 아마존이 ai 에이전트 플랫폼 instinct와 제휴, 결제는 alexa로 한다. amazon finds an outside shopping bot it can live with cx dive">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A3 AI 제품·서비스</span>
+    <span>CX Dive</span>
+    <span>· 12-23 21:00</span>
+    
+  </div>
+  <h3><a href="https://www.customerexperiencedive.com/news/amazon-finds-an-outside-shopping-bot-it-can-live-with/886617/" target="_blank" rel="noopener">아마존, 외부 쇼핑봇 Instinct와 손잡다</a></h3>
+  <p class="one">아마존이 AI 에이전트 플랫폼 Instinct와 제휴, 결제는 Alexa로 한다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">그동안 외부 쇼핑 AI를 막아 온 아마존이 의외의 제휴를 맺었다. Instinct의 AI 에이전트가 상품을 찾아 주되, 고객은 &#39;Alexa for Shopping&#39;을 거쳐 결제해야 한다. 결제 길목은 아마존이 그대로 쥐는 구조다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>플랫폼이 외부 AI 구매대행을 조건부로 받아들이기 시작했다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>커머스 연동 시 탐색과 결제를 분리한 이 방식이 제휴 조건의 표준이 될지 보라.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.customerexperiencedive.com/news/amazon-finds-an-outside-shopping-bot-it-can-live-with/886617/" target="_blank" rel="noopener">원제: Amazon finds an outside shopping bot it can live with ↗</a></p>
+  <p class="also">같은 소식: <a href="https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/" target="_blank" rel="noopener">Retail Dive</a></p>
+</article>
+
+<article class="card" data-cat="A3" data-id="79d03378f87d6241"
+  data-title="쇼피파이 Shell, 판매자가 직접 앱 만든다 (Shopify Unveils Shell: AI-Powered Custom Software for All Entrepreneurs)" data-text="쇼피파이 shell, 판매자가 직접 앱 만든다 쇼피파이가 코딩 없이 맞춤 앱을 만드는 ai 플랫폼 shell을 공개했다. shopify unveils shell: ai-powered custom software for all entrepreneurs small business trends">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip cat-A">A3 AI 제품·서비스</span>
+    <span>Small Business Trends</span>
+    <span>· 12-24 01:42</span>
+    
+  </div>
+  <h3><a href="https://smallbiztrends.com/shopify-unveils-shell-ai-powered-custom-software-for-all-entrepreneurs/" target="_blank" rel="noopener">쇼피파이 Shell, 판매자가 직접 앱 만든다</a></h3>
+  <p class="one">쇼피파이가 코딩 없이 맞춤 앱을 만드는 AI 플랫폼 Shell을 공개했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">쇼피파이가 AI 기반 플랫폼 Shell을 내놨다. 판매자가 맞춤 앱을 만들고 반복 업무를 자동화하며 스토어 기능을 바꿀 수 있고, 깊은 코딩 지식은 요구하지 않는다고 설명한다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>앱 외주 없이 매장 기능을 직접 손보는 판매자가 늘어난다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>쇼피파이 앱을 팔고 있다면 Shell로 대체 가능한 단순 기능부터 점검하라.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://smallbiztrends.com/shopify-unveils-shell-ai-powered-custom-software-for-all-entrepreneurs/" target="_blank" rel="noopener">원제: Shopify Unveils Shell: AI-Powered Custom Software for All Entrepreneurs ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A4" data-id="caf11fb46704aa2d"
+  data-title="95B 모델을 23GiB에 돌리는 러스트 엔진 (Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB)" data-text="95b 모델을 23gib에 돌리는 러스트 엔진 inferrax가 95b moe 모델을 23gib 메모리에서 구동한다고 공개했다. show hn: inferrax – rust and metal 4.1 llm engine running 95b moe in 23 gib hacker news (ai, 100점+)">
+  <div class="meta">
+    
+    <span class="chip cat-A">A4 오픈소스</span>
+    <span>Hacker News (AI, 100점+)</span>
+    <span>· 12-23 22:43</span>
+    <a class="hn" href="https://news.ycombinator.com/item?id=51022963" target="_blank" rel="noopener">HN 293점</a>
+  </div>
+  <h3><a href="https://github.com/erfanzar/inferrex" target="_blank" rel="noopener">95B 모델을 23GiB에 돌리는 러스트 엔진</a></h3>
+  <p class="one">Inferrax가 95B MoE 모델을 23GiB 메모리에서 구동한다고 공개했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">Rust와 Metal 4.1로 만든 LLM 실행 엔진 Inferrax가 Show HN에 올라와 249점·댓글 70개를 받았다. 950억 파라미터급 MoE(전문가 혼합: 일부 부품만 골라 쓰는 구조) 모델을 23GiB 안에서 돌린다고 소개한다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>큰 모델을 서버 없이 노트북급 장비에서 돌릴 여지가 생긴다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>맥 환경이면 직접 빌드해 토큰 생성 속도와 품질 저하를 기존 도구와 비교해 보라.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://github.com/erfanzar/inferrex" target="_blank" rel="noopener">원제: Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="A5" data-id="bc5ac5f251f83bf9"
+  data-title="&#34;구글이 제미나이를 최상위권에 되돌렸다&#34; (Google got Gemini back to the frontier)" data-text="&#34;구글이 제미나이를 최상위권에 되돌렸다&#34; 제미나이가 다시 최전선 모델 수준으로 올라왔다는 분석이 hn 상위권. google got gemini back to the frontier hacker news (ai, 100점+)">
+  <div class="meta">
+    
+    <span class="chip cat-A">A5 벤치마크·순위</span>
+    <span>Hacker News (AI, 100점+)</span>
+    <span>· 12-23 04:47</span>
+    <a class="hn" href="https://news.ycombinator.com/item?id=51012173" target="_blank" rel="noopener">HN 479점</a>
+  </div>
+  <h3><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/" target="_blank" rel="noopener">&#34;구글이 제미나이를 최상위권에 되돌렸다&#34;</a></h3>
+  <p class="one">제미나이가 다시 최전선 모델 수준으로 올라왔다는 분석이 HN 상위권.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">구글 제미나이가 선두 모델군에 복귀했다는 글이 Hacker News에서 136점·댓글 47개를 얻었다. 모델 경쟁 구도가 다시 흔들린다는 평가가 핵심이다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>선두 업체가 한 곳이 아니면 가격과 조건을 다시 협상할 수 있다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>주요 작업 프롬프트를 제미나이로도 돌려 품질·단가를 비교해 두라.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/" target="_blank" rel="noopener">원제: Google got Gemini back to the frontier ↗</a></p>
+  
+</article>
+</div>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="group world">
+  <h2 class="sec">세상은 이렇게 변하고 있다 <small>AI 모델 밖에서 일어나는 변화</small></h2>
+  
+  <div class="catblock world-axis">
+    <div class="grid">
+<article class="card" data-cat="C3" data-id="a9332cfb44adea5b"
+  data-title="수학자들, OpenAI에 &#34;증명 과정 공개하라&#34; (Mathematicians challenge OpenAI to show its receipts)" data-text="수학자들, openai에 &#34;증명 과정 공개하라&#34; 수학 난제를 풀었다는 openai·anthropic에 수학계가 근거 공개를 요구했다. mathematicians challenge openai to show its receipts the verge ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip tag">과학·의료</span>
+    
+    <span>The Verge AI</span>
+    <span>· 12-23 04:43</span>
+    
+  </div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize" target="_blank" rel="noopener">수학자들, OpenAI에 &#34;증명 과정 공개하라&#34;</a></h3>
+  <p class="one">수학 난제를 풀었다는 OpenAI·Anthropic에 수학계가 근거 공개를 요구했다.</p>
+  <p class="how"><b>원리</b> 수학계의 검증 방식은 결과만 보지 않는다. 푸는 과정을 전부 공개해 다른 수학자가 단계별로 따라가며 틀린 곳이 없는지 확인하는 것이 기본 규칙이다.</p>
+  
+  
+  <div class="fold">
+    <p class="detail">OpenAI와 Anthropic은 세계적인 난제 일부를 풀었다고 주장한다. 하지만 수학계의 기본 규칙인 &#39;풀이 과정 공개&#39;에는 소극적이고, 발견 내용을 제대로 발표하는 것조차 그만둔 듯 보인다고 기사는 지적한다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI 회사의 성과 발표를 그대로 믿기 어렵다는 신호다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>벤치마크·성능 주장 인용 시 재현 가능한 근거가 공개됐는지 먼저 확인하자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize" target="_blank" rel="noopener">원제: Mathematicians challenge OpenAI to show its receipts ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="C4" data-id="5d946535ff754ccf"
+  data-title="AI의 기후 영향, 알려진 것보다 크다 (AI is worse for the climate than previously known)" data-text="ai의 기후 영향, 알려진 것보다 크다 ai가 기후에 미치는 악영향이 기존에 알려진 것보다 심각하다는 글이 화제다. ai is worse for the climate than previously known hacker news (ai, 100점+)">
+  <div class="meta">
+    
+    <span class="chip tag">인프라·에너지·지정학</span>
+    
+    <span>Hacker News (AI, 100점+)</span>
+    <span>· 12-23 06:02</span>
+    <a class="hn" href="https://news.ycombinator.com/item?id=51013474" target="_blank" rel="noopener">HN 246점</a>
+  </div>
+  <h3><a href="https://skepticalscience.com/ai-worse-for-climate.html" target="_blank" rel="noopener">AI의 기후 영향, 알려진 것보다 크다</a></h3>
+  <p class="one">AI가 기후에 미치는 악영향이 기존에 알려진 것보다 심각하다는 글이 화제다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">해커뉴스에서 163점, 댓글 78개를 기록하며 상위에 올랐다. 구체적 수치나 출처는 제목·요약에 나와 있지 않아, 논의 주제는 AI의 환경 부담이 과소평가돼 왔다는 점으로 보인다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI 사용량이 늘수록 환경 부담 설명 요구도 커진다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>모델 호출량·추론 비용을 로그로 남겨 두면 나중에 환경·비용 질문에 답하기 쉽다.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://skepticalscience.com/ai-worse-for-climate.html" target="_blank" rel="noopener">원제: AI is worse for the climate than previously known ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="B2" data-id="568d67e6a0a608d7"
+  data-title="구글 인정 &#34;AI 검색에 방문자 크게 줄어&#34; (Google admits AI search is making ‘far fewer people’ visit websites)" data-text="구글 인정 &#34;ai 검색에 방문자 크게 줄어&#34; 구글이 ai 검색 때문에 출처 사이트 클릭이 크게 줄었다고 인정했다. google admits ai search is making ‘far fewer people’ visit websites the verge ai">
+  <div class="meta">
+    <span class="stars s4" role="img" aria-label="중요도 5점 만점에 4점" title="중요도 4/5"><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg><svg class="star off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></svg></span>
+    <span class="chip tag">일상·소비</span>
+    
+    <span>The Verge AI</span>
+    <span>· 12-22 22:27</span>
+    
+  </div>
+  <h3><a href="https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites" target="_blank" rel="noopener">구글 인정 &#34;AI 검색에 방문자 크게 줄어&#34;</a></h3>
+  <p class="one">구글이 AI 검색 때문에 출처 사이트 클릭이 크게 줄었다고 인정했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">12월 15일 구글 클라우드 블로그에 올라온 글에서 구글 담당자 Vinod Muralidhar와 Mike Hansen이 출처로 삼은 사이트로 넘어가는 사람이 &#39;훨씬 적다&#39;고 적었다. 이 글은 현재 삭제됐고, Search Engine Roundtable이 포착해 알려졌다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>검색 유입에 기대던 사업 모델이 흔들린다는 공식 확인이다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>검색 유입 의존도를 점검하고 앱·뉴스레터 등 직접 채널 비중을 높이는 계획을 세우자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites" target="_blank" rel="noopener">원제: Google admits AI search is making ‘far fewer people’ visit websites ↗</a></p>
+  
+</article>
+
+<article class="card" data-cat="C2" data-id="520c04e3cccbb486"
+  data-title="AI 연구실의 암호 해독 제한에 반발 (Are we in the middle of the next crypto war?)" data-text="ai 연구실의 암호 해독 제한에 반발 주요 ai 연구소가 암호 해독 기능을 제한하자 미국 암호학계가 반발했다. are we in the middle of the next crypto war? techcrunch ai">
+  <div class="meta">
+    
+    <span class="chip tag">규칙·사회</span>
+    
+    <span>TechCrunch AI</span>
+    <span>· 12-23 00:00</span>
+    
+  </div>
+  <h3><a href="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/" target="_blank" rel="noopener">AI 연구실의 암호 해독 제한에 반발</a></h3>
+  <p class="one">주요 AI 연구소가 암호 해독 기능을 제한하자 미국 암호학계가 반발했다.</p>
+  
+  
+  
+  <div class="fold">
+    <p class="detail">최근 주요 AI 연구소들이 암호 해독(cryptanalysis, 암호를 깨는 분석) 관련 사용을 제한했다. 암호학계는 이를 &#39;암호를 누가 통제하는가&#39;를 둘러싼 오랜 싸움의 또 다른 국면으로 보고 있다.</p>
+    
+    <dl class="teach">
+      <div><dt>왜 중요?</dt><dd>AI 제공사의 사용 제한이 특정 산업 전체를 막을 수 있다.</dd></div>
+      
+      <div><dt>개발 포인트</dt><dd>보안·암호 관련 기능을 만든다면 사용하는 모델의 금지 정책 범위를 미리 확인하자.</dd></div>
+    </dl>
+    
+  </div>
+  <button class="more" type="button" aria-expanded="false">자세히 ▾</button>
+  
+  <p class="orig"><a href="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/" target="_blank" rel="noopener">원제: Are we in the middle of the next crypto war? ↗</a></p>
+  
+</article>
+</div>
+  </div>
+</section>
+
+
+
+<section class="box weekly-link">
+  <div class="label">주간 요약 — 12/14 ~ 12/20</div>
+  <h3><a href="../weekly/2026-W51.html">지난주 오늘 소식 소식 84건 →</a></h3>
+</section>
+
+
+</main>
+<footer class="wrap foot">
+  생성 2026-12-24 09:26 KST · 공식 RSS·API만 수집 · 원문 저작권은 각 출처에 있습니다
+</footer>
+<script src="../static/app.js?v=cda8c0e424"></script>
+</body>
+</html>
